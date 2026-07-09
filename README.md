@@ -132,5 +132,9 @@ _包含单本黑名单和基于标签的自动拦截风控。作用域支持：`
 
 ### 鸣谢
 
--再次感谢[JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) API
+- **再次感谢**[JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) **API**
 
+#### 未来规划
+
+- **平台支持**：计划支持更多平台如discord/telegram等
+- **操作逻辑**：支持自定义上传方式，不只是PDF
