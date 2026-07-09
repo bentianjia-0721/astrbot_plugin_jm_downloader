@@ -16,6 +16,14 @@ JMComic 漫画下载器 — 通过 /jm 命令下载禁漫天堂漫画并转为 P
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# 将插件目录加入 sys.path，以优先导入本地融合的所有依赖库
+_plugin_dir = str(Path(__file__).parent.resolve())
+if _plugin_dir not in sys.path:
+    sys.path.insert(0, _plugin_dir)
+
 import asyncio
 import json
 import os
